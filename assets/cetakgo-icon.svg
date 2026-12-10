@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CetakGo">
+  <rect width="512" height="512" rx="116" fill="#0E2A47"/>
+  <path d="M152 88H316L388 160V404a20 20 0 0 1-20 20H152a20 20 0 0 1-20-20V108a20 20 0 0 1 20-20Z" fill="#FFFFFF"/>
+  <path d="M316 88L388 160H336a20 20 0 0 1-20-20Z" fill="#00AEEF"/>
+  <rect x="170" y="196" width="130" height="16" rx="8" fill="#C9D6E2"/>
+  <rect x="170" y="232" width="176" height="16" rx="8" fill="#C9D6E2"/>
+  <rect x="170" y="268" width="104" height="16" rx="8" fill="#C9D6E2"/>
+  <rect x="160" y="336" width="30" height="30" rx="6" fill="#00AEEF"/>
+  <rect x="196" y="336" width="30" height="30" rx="6" fill="#E6007E"/>
+  <rect x="232" y="336" width="30" height="30" rx="6" fill="#FFD400"/>
+  <rect x="268" y="336" width="30" height="30" rx="6" fill="#1B1B1B"/>
+  <circle cx="382" cy="394" r="72" fill="#E6007E" stroke="#0E2A47" stroke-width="16"/>
+  <path d="M352 394H408M386 368L412 394L386 420" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
